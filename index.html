@@ -8,14 +8,13 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="description" content="Tempra : politique de confidentialité et aide. Privacy policy and help.">
 
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&family=Inter:wght@400;500;600&display=swap">
 <style>
 /* Layout: one reading column, a sticky bar with the language switch and the two sections (privacy, help) */
 :root {
   --bg: #F6F8F7; --surface: #FFFFFF; --fg: #16201B; --muted: #5C6A63; --line: #DCE3DF;
   --accent: #128A4F; --accent-soft: #E3F4EA; --warn: #9A5B00; --warn-soft: #FFF3DF;
-  --display: "Archivo", "Helvetica Neue", Arial, sans-serif;
-  --body: "Inter", -apple-system, "Segoe UI", Roboto, sans-serif;
+  --display: -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --body: -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
   --bg: #101418; --surface: #1A2027; --fg: #EEF2F0; --muted: #98A49E; --line: #2A333B;
@@ -43,7 +42,7 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 button:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
 h1 { font-family: var(--display); font-size: clamp(28px, 6vw, 40px); line-height: 1.15; margin: 40px 0 8px; text-wrap: balance; }
-h2 { font-family: var(--display); font-size: 24px; margin: 48px 0 8px; text-wrap: balance; scroll-margin-top: 80px; }
+h2 { font-family: var(--display); font-size: 24px; margin: 48px 0 8px; text-wrap: balance; scroll-margin-top: 120px; }
 h3 { font-size: 16px; font-weight: 600; margin: 28px 0 6px; }
 p, li { max-width: 65ch; }
 p { margin: 0 0 12px; }
@@ -97,16 +96,16 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 56px 0 0; }
         <span data-l="fr">Politique de confidentialité</span>
         <span data-l="en">Privacy policy</span>
       </h1>
-      <p class="meta"><span data-l="fr">Dernière mise à jour : 15 novembre 2026</span><span data-l="en">Last updated: 15 November 2026</span></p>
+      <p class="meta"><span data-l="fr">Dernière mise à jour : 22 décembre 2026</span><span data-l="en">Last updated: 22 December 2026</span></p>
 
-      <p class="lede" data-l="fr">Tempra est un carnet d'entraînement pour iPhone et Apple Watch. Il calcule ta récupération, ton effort et ton énergie à partir de tes séances et d'Apple Santé. Tout est calculé sur ton appareil : nous ne recevons aucune de tes données.</p>
-      <p class="lede" data-l="en">Tempra is a training log for iPhone and Apple Watch. It calculates your recovery, strain and energy from your workouts and Apple Health. Everything is calculated on your device: we never receive any of your data.</p>
+      <p class="lede" data-l="fr">Tempra est un carnet d'entraînement pour iPhone et Apple Watch. Il calcule ta récupération, ton effort et ton énergie à partir de tes séances et d'Apple Santé. Tout est calculé sur ton appareil. Seules les salles passent par notre serveur : celle que tu cherches, et ses machines si tu choisis de les partager.</p>
+      <p class="lede" data-l="en">Tempra is a training log for iPhone and Apple Watch. It calculates your recovery, strain and energy from your workouts and Apple Health. Everything is calculated on your device. Only gyms go through our server: the one you look up, and its machines if you choose to share them.</p>
 
       <div class="summary">
         <div class="chip"><b data-l="fr">Pas de compte</b><b data-l="en">No account</b><span data-l="fr">ni inscription</span><span data-l="en">no sign-up</span></div>
-        <div class="chip"><b data-l="fr">Pas de serveur</b><b data-l="en">No server</b><span data-l="fr">rien n'est envoyé</span><span data-l="en">nothing is sent</span></div>
+        <div class="chip"><b data-l="fr">Santé et séances</b><b data-l="en">Health and workouts</b><span data-l="fr">jamais envoyées à Tempra</span><span data-l="en">never sent to Tempra</span></div>
         <div class="chip"><b data-l="fr">Pas de pub</b><b data-l="en">No ads</b><span data-l="fr">ni pistage</span><span data-l="en">no tracking</span></div>
-        <div class="chip"><b data-l="fr">Pas de revente</b><b data-l="en">Never sold</b><span data-l="fr">ni partage</span><span data-l="en">or shared</span></div>
+        <div class="chip"><b data-l="fr">Pas de revente</b><b data-l="en">Never sold</b><span data-l="fr">de tes données</span><span data-l="en">your data stays yours</span></div>
       </div>
 
       <h2><span data-l="fr">Ce que l'app utilise et où ça reste</span><span data-l="en">What the app uses and where it stays</span></h2>
@@ -124,13 +123,13 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 56px 0 0; }
               <td><span data-l="fr">iPhone et montre</span><span data-l="en">iPhone and watch</span></td>
             </tr>
             <tr>
-              <td><span data-l="fr">Apple Santé (lecture) : sommeil, fréquence cardiaque, VFC, respiration, oxygène, température au poignet, pas, étages, temps debout, énergie active, entraînements, date de naissance</span><span data-l="en">Apple Health (read): sleep, heart rate, HRV, breathing, oxygen, wrist temperature, steps, floors, standing time, active energy, workouts, date of birth</span></td>
-              <td><span data-l="fr">Scores de récupération, d'effort et d'énergie ; la date de naissance sert à estimer ta fréquence cardiaque maximale</span><span data-l="en">Recovery, strain and energy scores; date of birth is used to estimate your maximum heart rate</span></td>
+              <td><span data-l="fr">Apple Santé (lecture) : sommeil, fréquence cardiaque, VFC, respiration, oxygène, température au poignet, pas, distance, étages, temps debout, énergie dépensée, entraînements, poids, VO2 max, date de naissance</span><span data-l="en">Apple Health (read): sleep, heart rate, HRV, breathing, oxygen, wrist temperature, steps, distance, floors, standing time, energy burned, workouts, weight, VO2 max, date of birth</span></td>
+              <td><span data-l="fr">Scores de récupération, d'effort et d'énergie ; suivi du poids et de la VO2 max ; la date de naissance sert à estimer ta fréquence cardiaque maximale</span><span data-l="en">Recovery, strain and energy scores; weight and VO2 max trends; date of birth is used to estimate your maximum heart rate</span></td>
               <td><span data-l="fr">iPhone</span><span data-l="en">iPhone</span></td>
             </tr>
             <tr>
-              <td><span data-l="fr">Apple Santé (écriture) : tes séances de musculation</span><span data-l="en">Apple Health (write): your strength workouts</span></td>
-              <td><span data-l="fr">L'Apple Watch enregistre la séance et ta fréquence cardiaque</span><span data-l="en">The Apple Watch records the workout and your heart rate</span></td>
+              <td><span data-l="fr">Apple Santé (écriture) : tes séances (durée, pouls, calories, distance de marche) et, si tu l'actives, ton poids</span><span data-l="en">Apple Health (write): your workouts (length, heart rate, calories, walking distance) and, if you turn it on, your weight</span></td>
+              <td><span data-l="fr">Retrouver tes séances avec tes autres entraînements</span><span data-l="en">Keep your workouts with your other activity</span></td>
               <td><span data-l="fr">Apple Santé</span><span data-l="en">Apple Health</span></td>
             </tr>
             <tr>
@@ -139,9 +138,29 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 56px 0 0; }
               <td><span data-l="fr">iPhone</span><span data-l="en">iPhone</span></td>
             </tr>
             <tr>
+              <td><span data-l="fr">Ton profil : objectif, niveau, âge, grossesse si tu l'indiques</span><span data-l="en">Your profile: goal, level, age, pregnancy if you enter it</span></td>
+              <td><span data-l="fr">Adapter les exercices</span><span data-l="en">Adapt your exercises</span></td>
+              <td><span data-l="fr">iPhone</span><span data-l="en">iPhone</span></td>
+            </tr>
+            <tr>
+              <td><span data-l="fr">Mensurations et résultats de tests (Mes performances)</span><span data-l="en">Body measurements and test results (My performance)</span></td>
+              <td><span data-l="fr">Suivre ton évolution</span><span data-l="en">Track how you change</span></td>
+              <td><span data-l="fr">iPhone</span><span data-l="en">iPhone</span></td>
+            </tr>
+            <tr>
               <td><span data-l="fr">Composition corporelle (PDF que tu importes)</span><span data-l="en">Body composition (PDF you import)</span></td>
               <td><span data-l="fr">Suivre ton évolution</span><span data-l="en">Track how you change</span></td>
               <td><span data-l="fr">iPhone</span><span data-l="en">iPhone</span></td>
+            </tr>
+            <tr>
+              <td><span data-l="fr">Bluetooth (si tu connectes une montre ou une ceinture cardio)</span><span data-l="en">Bluetooth (if you connect a watch or heart rate strap)</span></td>
+              <td><span data-l="fr">Afficher ton pouls pendant la séance</span><span data-l="en">Show your heart rate during your workout</span></td>
+              <td><span data-l="fr">iPhone, et Apple Santé avec ta séance</span><span data-l="en">iPhone, and Apple Health with your workout</span></td>
+            </tr>
+            <tr>
+              <td><span data-l="fr">Programme reçu de ton kiné (fichier .tempra)</span><span data-l="en">Program from your physio (.tempra file)</span></td>
+              <td><span data-l="fr">L'ajouter à tes séances, si tu l'acceptes</span><span data-l="en">Add it to your workouts, if you accept it</span></td>
+              <td><span data-l="fr">iPhone. L'app ne renvoie rien à ton kiné</span><span data-l="en">iPhone. The app sends nothing back to your physio</span></td>
             </tr>
             <tr>
               <td><span data-l="fr">Calendrier (si tu l'autorises)</span><span data-l="en">Calendar (if you allow it)</span></td>
@@ -153,29 +172,82 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 56px 0 0; }
               <td><span data-l="fr">Photographier les machines et le plan de ta salle</span><span data-l="en">Photograph your gym's machines and map</span></td>
               <td><span data-l="fr">iPhone</span><span data-l="en">iPhone</span></td>
             </tr>
+            <tr>
+              <td><span data-l="fr">Salle partagée et ses machines (si tu acceptes)</span><span data-l="en">Shared gym and its machines (if you agree)</span></td>
+              <td><span data-l="fr">Aider les autres sportifs de la salle</span><span data-l="en">Help the gym's other members</span></td>
+              <td><span data-l="fr">Notre serveur, à Paris</span><span data-l="en">Our server, in Paris</span></td>
+            </tr>
           </tbody>
         </table>
       </div>
 
+      <h2 id="partage"><span data-l="fr">Partage des machines de ta salle</span><span data-l="en">Sharing your gym's machines</span></h2>
+      <p data-l="fr">L'app te demande ton accord une fois par salle. Sans ton accord, tes ajouts et corrections restent sur ton iPhone.</p>
+      <p data-l="en">The app asks for your consent once per gym. Without it, your additions and corrections stay on your iPhone.</p>
+
+      <h3><span data-l="fr">Ce qui est envoyé, si tu acceptes</span><span data-l="en">What is sent, if you agree</span></h3>
+      <ul data-l="fr">
+        <li>la salle ; si tu l'as créée : son nom, sa ville et son code postal</li>
+        <li>la marque, le nom et le type des machines que tu ajoutes, corriges ou signales absentes</li>
+        <li>un numéro tiré au sort, différent pour chaque salle : il sert à compter les avis sans savoir qui tu es, et sans relier tes salles entre elles</li>
+      </ul>
+      <ul data-l="en">
+        <li>the gym; if you created it: its name, city and postcode</li>
+        <li>the brand, name and type of the machines you add, correct or report missing</li>
+        <li>a random number, different for each gym: it lets us count reports without knowing who you are, and without linking your gyms together</li>
+      </ul>
+      <p data-l="fr">Ne sont jamais envoyés : ton nom, ton e-mail, ta santé, tes séances, tes blessures, tes réglages, tes notes et tes photos.</p>
+      <p data-l="en">Never sent: your name, email, health, workouts, injuries, settings, notes and photos.</p>
+
+      <h3><span data-l="fr">Ce que les autres voient</span><span data-l="en">What others see</span></h3>
+      <p data-l="fr">La salle et ses machines, sans savoir qui les a ajoutées. Quand 2 personnes signalent une machine absente, elle est retirée.</p>
+      <p data-l="en">The gym and its machines, not who added them. When 2 people report a machine missing, it is removed.</p>
+
+      <h3><span data-l="fr">Recherche d'une salle</span><span data-l="en">Searching for a gym</span></h3>
+      <p data-l="fr">Même sans partager, l'app contacte notre serveur quand tu cherches ou choisis une salle, pour recevoir sa liste de machines. Le texte que tu tapes n'est pas envoyé ; la salle choisie l'est, sans ton numéro.</p>
+      <p data-l="en">Even if you don't share, the app contacts our server when you search for or pick a gym, to receive its list of machines. The text you type isn't sent; the gym you pick is, without your number.</p>
+
+      <h3><span data-l="fr">Hébergement et durée</span><span data-l="en">Hosting and retention</span></h3>
+      <p data-l="fr">Le serveur est à Paris, chez notre hébergeur Supabase. Comme tout service en ligne, il voit ton adresse IP pendant l'échange ; elle peut rester jusqu'à 7 jours dans ses journaux techniques. Nous ne l'enregistrons pas avec tes ajouts. La liste des machines est gardée tant qu'elle sert aux utilisateurs.</p>
+      <p data-l="en">The server is in Paris, run by our hosting provider Supabase. Like any online service, it sees your IP address during the exchange; it may stay in its technical logs for up to 7 days. We don't store it with your additions. The machine list is kept for as long as it is useful to users.</p>
+
+      <h3><span data-l="fr">Arrêter ou faire retirer</span><span data-l="en">Stopping or removing</span></h3>
+      <p data-l="fr">Coupe « Partager ses machines » dans la fiche de la salle : plus aucun ajout ne part. Ce qui est déjà partagé reste dans la liste. Pour faire retirer une salle ou une machine, écris-nous en indiquant laquelle.</p>
+      <p data-l="en">Turn off “Share its machines” on the gym's page: no more additions are sent. What is already shared stays in the list. To have a gym or machine removed, write to us and tell us which one.</p>
+
+      <h2><span data-l="fr">Le reste de l'app</span><span data-l="en">The rest of the app</span></h2>
+
       <h3><span data-l="fr">Données d'Apple Santé</span><span data-l="en">Apple Health data</span></h3>
-      <p data-l="fr">Les données lues dans Apple Santé servent uniquement à calculer tes scores dans l'app. Elles ne sont jamais envoyées sur internet, jamais utilisées pour de la publicité et jamais vendues ni partagées. Tu choisis ce que l'app peut lire dans Réglages › Santé › Accès aux données et appareils.</p>
-      <p data-l="en">Data read from Apple Health is used only to calculate your scores in the app. It is never sent over the internet, never used for advertising, and never sold or shared. You choose what the app can read in Settings › Health › Data Access &amp; Devices.</p>
+      <p data-l="fr">Les données lues dans Apple Santé servent uniquement à calculer tes scores et à afficher ton suivi dans l'app. L'app ne les envoie jamais à un serveur, ne les utilise jamais pour de la publicité et ne les vend jamais. Tu choisis ce que l'app peut lire dans Réglages › Santé › Accès aux données et appareils.</p>
+      <p data-l="en">Data read from Apple Health is used only to calculate your scores and show your trends in the app. The app never sends it to a server, never uses it for advertising, and never sells it. You choose what the app can read in Settings › Health › Data Access &amp; Devices.</p>
 
       <h3><span data-l="fr">Sauvegardes et exports</span><span data-l="en">Backups and exports</span></h3>
-      <p data-l="fr">L'app crée un fichier de sauvegarde ou un export (tableau, données santé) uniquement quand tu le demandes. C'est toi qui choisis où l'enregistrer ou à qui l'envoyer : iCloud Drive, un e-mail, une autre app. Ces services suivent alors leurs propres règles de confidentialité.</p>
-      <p data-l="en">The app creates a backup file or an export (spreadsheet, health data) only when you ask. You decide where to save it or who to send it to: iCloud Drive, an email, another app. Those services then follow their own privacy rules.</p>
+      <p data-l="fr">L'app crée un fichier de sauvegarde ou un export (tableau, données santé, bilan) uniquement quand tu le demandes. C'est toi qui choisis où l'enregistrer ou à qui l'envoyer : iCloud Drive, un e-mail, une autre app. Ces services suivent alors leurs propres règles de confidentialité. Si tu as activé la sauvegarde iCloud de ton iPhone, Apple peut aussi y inclure les données de l'app.</p>
+      <p data-l="en">The app creates a backup file or an export (spreadsheet, health data, summary) only when you ask. You decide where to save it or who to send it to: iCloud Drive, an email, another app. Those services then follow their own privacy rules. If iCloud Backup is on for your iPhone, Apple may also include the app's data in it.</p>
+
+      <h3><span data-l="fr">Abonnement Tempra Plus</span><span data-l="en">Tempra Plus subscription</span></h3>
+      <p data-l="fr">L'achat, le paiement et la résiliation passent par Apple. Nous ne voyons ni ton nom, ni ta carte. L'app vérifie sur ton iPhone si l'abonnement est actif, et Apple nous donne des chiffres de vente.</p>
+      <p data-l="en">Purchase, payment and cancellation go through Apple. We don't see your name or your card. The app checks on your iPhone whether the subscription is active, and Apple gives us sales figures.</p>
+
+      <h3><span data-l="fr">Version de test (TestFlight)</span><span data-l="en">Test version (TestFlight)</span></h3>
+      <p data-l="fr">Si tu testes l'app avec TestFlight, Apple nous transmet tes retours, tes captures d'écran, les rapports de plantage et des informations sur ton appareil. Si tu es invité par e-mail, nous voyons aussi cette adresse.</p>
+      <p data-l="en">If you test the app with TestFlight, Apple sends us your feedback, screenshots, crash reports and information about your device. If you're invited by email, we also see that address.</p>
 
       <h3><span data-l="fr">Liens externes</span><span data-l="en">External links</span></h3>
-      <p data-l="fr">Certains boutons ouvrent un site dans ton navigateur : vidéos de démonstration sur YouTube, fiches des fabricants de machines. L'app n'envoie à ces sites que le nom de l'exercice ou de la machine recherché.</p>
-      <p data-l="en">Some buttons open a website in your browser: demo videos on YouTube, machine manufacturer pages. The app only sends these sites the name of the exercise or machine you're looking up.</p>
+      <p data-l="fr">Certains boutons ouvrent un site dans ton navigateur : vidéos de démonstration sur YouTube, fiches des fabricants de machines, itinéraire vers ta salle dans Plans. L'app leur transmet seulement l'exercice, la machine ou l'adresse à afficher.</p>
+      <p data-l="en">Some buttons open a website in your browser: demo videos on YouTube, machine manufacturer pages, directions to your gym in Maps. The app only passes on the exercise, machine or address to show.</p>
 
       <h3><span data-l="fr">Notifications</span><span data-l="en">Notifications</span></h3>
       <p data-l="fr">Les rappels (séance du jour, questionnaire du matin, fin de repos) sont programmés sur ton iPhone. Aucun serveur ne les envoie.</p>
       <p data-l="en">Reminders (today's workout, morning check-in, end of rest) are scheduled on your iPhone. No server sends them.</p>
 
       <h3><span data-l="fr">Supprimer tes données</span><span data-l="en">Deleting your data</span></h3>
-      <p data-l="fr">Supprimer l'app de ton iPhone et de ta montre efface toutes ses données. Les séances déjà enregistrées dans Apple Santé restent dans Santé, où tu peux les supprimer. Comme nous ne détenons aucune donnée te concernant, nous n'avons rien à corriger, exporter ou effacer de notre côté.</p>
-      <p data-l="en">Deleting the app from your iPhone and watch erases all its data. Workouts already saved to Apple Health stay in Health, where you can delete them. Since we hold no data about you, there is nothing for us to correct, export or erase on our side.</p>
+      <p data-l="fr">Supprimer l'app de ton iPhone et de ta montre efface les données qu'elle y garde. Restent à supprimer séparément : les séances et le poids enregistrés dans Apple Santé, tes fichiers de sauvegarde et d'export, et ce que tu as ajouté à ton calendrier. Les machines déjà partagées restent dans la liste de la salle.</p>
+      <p data-l="en">Deleting the app from your iPhone and watch erases the data it keeps there. To delete separately: workouts and weight saved to Apple Health, your backup and export files, and anything you added to your calendar. Machines already shared stay in the gym's list.</p>
+
+      <h3><span data-l="fr">Tes droits</span><span data-l="en">Your rights</span></h3>
+      <p data-l="fr">L'app est éditée par Thomas Van den Heede, responsable de ces données. Le partage repose sur ton accord ; l'envoi des listes de machines, sur notre intérêt à faire fonctionner la recherche. Tu peux demander l'accès, la correction ou l'effacement en nous écrivant. Comme les ajouts sont anonymes pour nous, nous aurons besoin de savoir de quelle salle il s'agit et nous ne pourrons pas toujours retrouver les tiens. Tu peux aussi adresser une réclamation à la CNIL (cnil.fr).</p>
+      <p data-l="en">The app is published by Thomas Van den Heede, who is responsible for this data. Sharing relies on your consent; delivering machine lists relies on our interest in making search work. You can ask for access, correction or erasure by writing to us. Because we can't tell who made an addition, we'll need to know which gym it concerns and may not always be able to find yours. You can also complain to your data protection authority (in France, the CNIL: cnil.fr).</p>
 
       <div class="note">
         <b data-l="fr">Santé.</b><b data-l="en">Health.</b>
@@ -184,8 +256,8 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 56px 0 0; }
       </div>
 
       <h3><span data-l="fr">Changements</span><span data-l="en">Changes</span></h3>
-      <p data-l="fr">Si l'app se met un jour à envoyer des données hors de ton appareil (par exemple une synchronisation), cette page sera mise à jour avant, et l'app te demandera ton accord.</p>
-      <p data-l="en">If the app ever starts sending data off your device (for example for syncing), this page will be updated first, and the app will ask for your consent.</p>
+      <p data-l="fr">Si l'app se met un jour à envoyer d'autres données (par exemple pour les partager avec un coach), cette page sera mise à jour avant, et l'app te demandera ton accord.</p>
+      <p data-l="en">If the app ever starts sending other data (for example to share it with a coach), this page will be updated first, and the app will ask for your consent.</p>
     </section>
 
     <hr>
@@ -222,6 +294,18 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 56px 0 0; }
         <summary><span data-l="fr">La jauge d'énergie me semble fausse</span><span data-l="en">The energy gauge seems wrong</span></summary>
         <p data-l="fr">Les 15 premiers jours, l'app apprend sur toi : réponds aux questions d'énergie et au questionnaire du matin. Tu peux tout recommencer dans Moi › Ce que l'app a appris.</p>
         <p data-l="en">For the first 15 days, the app learns about you: answer the energy questions and the morning check-in. You can start over in Me › What the app has learned.</p>
+      </details>
+
+      <details>
+        <summary><span data-l="fr">Une machine de ma salle est fausse ou absente</span><span data-l="en">A machine at my gym is wrong or missing</span></summary>
+        <p data-l="fr">Moi › Mes salles › ta salle. Ajoute-la avec le bouton +, ou supprime-la et choisis « Elle n'est pas dans la salle » si le partage est activé.</p>
+        <p data-l="en">Me › My gyms › your gym. Add it with the + button, or delete it and choose “It's not in the gym” if sharing is on.</p>
+      </details>
+
+      <details>
+        <summary><span data-l="fr">Comment résilier mon abonnement ?</span><span data-l="en">How do I cancel my subscription?</span></summary>
+        <p data-l="fr">Réglages › ton nom › Abonnements › Tempra. Supprimer l'app ne résilie pas l'abonnement.</p>
+        <p data-l="en">Settings › your name › Subscriptions › Tempra. Deleting the app doesn't cancel the subscription.</p>
       </details>
 
       <h3><span data-l="fr">Nous contacter</span><span data-l="en">Contact us</span></h3>
